@@ -1,0 +1,370 @@
+:root {
+    --color-primary: #0077b6;
+    --color-secondary: #00b4d8;
+    --color-text: #333;
+    --color-light: #f1faee;
+    --color-white: #ffffff;
+    --color-dark: #1d3557;
+
+    --font-heading: 'Georgia', serif;
+    --font-body: 'Helvetica Neue', Arial, sans-serif;
+
+    --spacing-large: 2.5rem;
+    --spacing-medium: 1.5rem;
+    --spacing-small: 0.75rem;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-medium);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-secondary);
+}
+
+main {
+    padding: var(--spacing-large) 5%;
+    flex-grow: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+    background-color: var(--color-white);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.hero {
+    height: 150vh;
+    background-image: url('assets/images/hero_central_visayas.jpg');
+    background-position: center;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-white);
+    text-align: center;
+    position: relative;
+
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    padding: var(--spacing-medium);
+}
+
+.hero h1 {
+    font-size: 4rem;
+    color: var(--color-white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.tagline {
+    font-size: 1.5rem;
+    color: #f0f0f0;
+    margin-top: var(--spacing-small);
+}
+
+
+nav {
+    background-color: var(--color-dark);
+    padding: var(--spacing-small) 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--color-light);
+    padding: 10px 15px;
+    display: block;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-radius: 4px;
+}
+
+
+.gallery-grid {
+    text-align: center;
+}
+
+.gallery-grid div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: var(--spacing-medium);
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+.tourist-spot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-medium);
+}
+
+.tourist-spot img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: var(--spacing-small);
+}
+
+.tourist-spot h2 {
+    margin-top: 0;
+}
+
+.location {
+    font-style: italic;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+
+.activity-category ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.activity-category li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #ddd;
+}
+
+.activity-category img {
+    width: 350px;
+    height: 350px;
+    margin-right: 15px;
+}
+
+
+.history-section p {
+    margin-bottom: var(--spacing-medium);
+    text-align: justify;
+}
+
+.cultural-highlights ul {
+    list-style-type: disc;
+    margin-left: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+}
+
+
+.trip-itinerary {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: var(--spacing-medium);
+}
+
+.trip-itinerary th,
+.trip-itinerary td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.trip-itinerary th {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    font-weight: bold;
+}
+
+.trip-itinerary tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: var(--color-dark);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="date"],
+.contact-form input[type="number"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: var(--font-body);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #008cba;
+}
+
+
+
+
+footer {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    text-align: center;
+    padding: 20px 5%;
+    font-size: 0.9rem;
+    margin-top: var(--spacing-large);
+}
+
+footer a {
+    color: var(--color-secondary);
+}
+
+
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    nav a {
+        padding: 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .gallery-grid div {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: var(--spacing-medium);
+    }
+
+    .hero {
+        height: 40vh;
+    }
+}

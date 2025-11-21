@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Central Visayas - [Your Tagline]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="history.html">History & Culture</a></li>
+            <li><a href="plan-your-trip.html">Plan Your Trip</a></li>
+        </ul>
+    </nav>
+
+    <h1>Plan Your Trip</h1>
+
+    <section class="itinerary">
+        <h2>Simple 3-Day Itinerary (Cebu & Bohol)</h2>
+
+        <table class="trip-itinerary">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Morning Activity</th>
+                    <th>Afternoon Activity</th>
+                    <th>Evening Activity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Day 1</td>
+                    <td>Explore Magellan's Cross and Sto. Niño Church (Cebu City)</td>
+                    <td>Visit Fort San Pedro and Colon Street (Cebu City)</td>
+                    <td>Dinner: Try authentic Cebu Lechon</td>
+                </tr>
+                <tr>
+                    <td>Day 2</td>
+                    <td>Ferry to Bohol; proceed to Carmen town</td>
+                    <td>Visit the Chocolate Hills observation deck</td>
+                    <td>Firefly watching along the Abatan River</td>
+                </tr>
+                <tr>
+                    <td>Day 3</td>
+                    <td>Meet the Tarsiers at a conservation area</td>
+                    <td>Cruise along the Loboc River (lunch included)</td>
+                    <td>Travel back to Cebu or prepare for departure</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="travel-tips">
+        <h2>Travel Tips</h2>
+        <ul>
+            <li>Transportation: Utilize grab (ride-hailing app) in Cebu City, or hire tricycles/motorcycles in
+                smaller towns.</li>
+            <li>Best Time to Visit: December to May offers the driest weather.</li>
+            <li>Currency: Philippine Peso (PHP). ATMs are widely available in city centers.</li>
+        </ul>
+    </section>
+
+    <section class="packing-checklist">
+        <h2>Basic Packing Checklist</h2>
+        <ul>
+            <li>Sunscreen and sunglasses</li>
+            <li>Light, breathable clothing</li>
+            <li>Swimwear and rash guard</li>
+            <li>Waterproof bag</li>
+            <li>First-aid essentials</li>
+        </ul>
+    </section>
+
+    <section class="contact-form-section">
+        <h2>Contact Us for More Info</h2>
+        <form action="#" method="POST" class="contact-form">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="visitDate">Planned Visit Date:</label>
+            <input type="date" id="visitDate" name="visitDate">
+
+            <label for="travelers">Number of Travelers:</label>
+            <input type="number" id="travelers" name="travelers" min="1" required>
+
+            <label for="questions">Your/More Questions:</label>
+            <textarea id="questions" name="questions" rows="4"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+</body>
